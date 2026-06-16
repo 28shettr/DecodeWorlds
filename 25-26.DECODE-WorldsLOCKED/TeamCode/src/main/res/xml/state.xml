@@ -1,0 +1,44 @@
+<Robot type="FirstInspires-FTC">
+    <LynxUsbDevice name="Control Hub Portal" serialNumber="(embedded)" parentModuleAddress="173">
+        <LynxModule name="Control Hub" port="173">
+            <goBILDA5202SeriesMotor name="backRight" port="0"/>
+            <goBILDA5202SeriesMotor name="spindexerMotor" port="1"/>
+            <goBILDA5202SeriesMotor name="intakeMotor" port="2"/>
+            <goBILDA5202SeriesMotor name="frontRight" port="3"/>
+
+            <Servo name="rightTurretServo" port="0"/>
+            <Servo name="leftTurretServo" port="1"/>
+            <Servo name="rightTiltServo" port="2"/>
+            <Servo name="rgblight2" port="3"/>
+            <Servo name="intakeLiftServo" port="4"/>
+            <Servo name="rightTriggerServo" port="5"/>
+
+            <ControlHubImuBHI260AP name="imu" port="0" bus="0"/>
+            <RevColorSensorV3 name="intakeChamber" port="0" bus="1"/>
+            <RevColorSensorV3 name="storageChambe" port="0" bus="2"/>
+            <goBILDAPinpoint name="pinpoint" port="0" bus="3"/>
+
+            <DigitalDevice name="magneticSensor" port="0"/>
+            <DigitalDevice name="beamBreak" port="2"/>
+        </LynxModule>
+
+        <LynxModule name="Expansion Hub 2" port="2">
+            <goBILDA5202SeriesMotor name="leftLauncher" port="0"/>
+            <goBILDA5202SeriesMotor name="frontLeft" port="1"/>
+            <goBILDA5202SeriesMotor name="backLeft" port="2"/>
+            <goBILDA5202SeriesMotor name="rightLauncher" port="3"/>
+
+            <Servo name="leftTriggerServo" port="0"/>
+            <Servo name="launcherGateServo" port="1"/>
+            <Servo name="leftTiltServo" port="2"/>
+            <Servo name="launcherHoodServo" port="3"/>
+            <Servo name="rgbLight1" port="4"/>
+            <Servo name="intakeRollerServo" port="5"/>
+
+
+            <RevColorSensorV3 name="launcherChamber" port="0" bus="3"/>
+
+            <AnalogInput name="turretAnalog" port="0"/>
+        </LynxModule>
+    </LynxUsbDevice>
+</Robot>

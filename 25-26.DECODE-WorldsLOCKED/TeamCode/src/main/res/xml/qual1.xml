@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<Calibrations>
+    <Robot type="FirstInspires-FTC">
+        <LynxUsbDevice name="Control Hub Portal" serialNumber="(embedded)" parentModuleAddress="173">
+            <LynxModule name="Expansion Hub 2" port="2">
+                <goBILDA5202SeriesMotor name="frontLeft" port="0" />
+                <goBILDA5202SeriesMotor name="spindexerMotor" port="1" />
+                <goBILDA5202SeriesMotor name="leftLauncher" port="2" />
+                <goBILDA5202SeriesMotor name="backLeft" port="3" />
+                <Servo name="leftPTO" port="0" />
+                <goBILDAPinpoint name="pinpoint" port="0" bus="1" />
+            </LynxModule>
+            <LynxModule name="Control Hub" port="173">
+                <goBILDA5202SeriesMotor name="backRight" port="0" />
+                <goBILDA5202SeriesMotor name="rightLauncher" port="1" />
+                <goBILDA5202SeriesMotor name="intakeMotor" port="2" />
+                <goBILDA5202SeriesMotor name="frontRight" port="3" />
+                <Servo name="rightPTO" port="5" />
+                <Servo name="turretServo" port="2" />
+                <Servo name="leftTriggerServo" port="3" />
+                <Servo name="rightTriggerServo" port="4" />
+                <Servo name="launcherHoodServo" port="0" />
+                <ControlHubImuBHI260AP name="imu" port="0" bus="0" />
+                <RevColorSensorV3 name="intakeChamberSensor" port="0" bus="1" />
+                <RevColorSensorV3 name="storageChamberSensor" port="0" bus="2" />
+                <RevColorSensorV3 name="launcherChamberSensor" port="0" bus="3" />
+            </LynxModule>
+        </LynxUsbDevice>
+    </Robot>
+</Calibrations>
+

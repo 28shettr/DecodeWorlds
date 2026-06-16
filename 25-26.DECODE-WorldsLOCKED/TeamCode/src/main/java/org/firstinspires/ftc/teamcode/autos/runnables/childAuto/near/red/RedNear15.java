@@ -1,0 +1,34 @@
+package org.firstinspires.ftc.teamcode.autos.runnables.childAuto.near.red;
+
+import com.pedropathing.geometry.Pose;
+import com.qualcomm.robotcore.eventloop.opmode.Autonomous;
+import com.qualcomm.robotcore.eventloop.opmode.Disabled;
+
+import org.firstinspires.ftc.teamcode.autos.runnables.baseAuto.BaseAuto;
+import org.firstinspires.ftc.teamcode.util.SavedData;
+
+import dev.nextftc.core.commands.Command;
+@Disabled
+@Autonomous(name = "Red Near 15", group = "Red-Near-Auto")
+public class RedNear15 extends BaseAuto {
+
+    @Override
+    protected SavedData.Alliance setAlliance() {
+        return SavedData.Alliance.RED;
+    }
+
+    @Override
+    protected Pose setStartingPose() {
+        return paths.nearStart;
+    }
+
+    @Override
+    protected Pose setTurretAutoPose() {
+        return paths.nearStart;
+    }
+
+    @Override
+    protected Command autoRoutine() {
+        return routines.Near15();
+    }
+}
